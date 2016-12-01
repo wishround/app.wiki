@@ -52,7 +52,7 @@
 | err\_description | String | Описание ошибки (в случае, если возникла ошибка) |
 | version | Number | Версия API. Текущее значение – 1 |
 | action | String | search\_wishes |
-| wishes | Object | Найденные желания (описание объекта см. ниже) |
+| wishes | Array (Object) | Найденные желания (описание объекта см. ниже) |
 
 **Объект**  **wish** :
 
@@ -103,3 +103,35 @@
 | wish\_user\_link | String (500) | Ссылка на товар, указанная автором желания либо установленная автоматически при создании желания с сайта-партнёра |
 | wish\_merchant | String (128) | Название сайта-партнёра, если желание было создано не вручную |
 | wish\_images | Array (String) | Массив строк, содержащий изображения, загруженные автором желания |
+
+MethodNotAllowed = 1,
+        DataIsEmpty = 2,
+        SignatureIsEmpty = 3,
+        FailToParseData = 4,
+        InvalidApiVersion = 5,
+        InvalidPublicKey = 6,
+        InvalidSignature = 7,
+        InvalidAction = 8,
+        InvalidRequest = 9,
+        InternalErrorUnexpectedBranch = 80,
+        InvalidEntityState = 90,
+        InvalidRegionalSite = 97,
+        EntityNotFound = 98,
+        InternalErrorDb = 99,
+        InvalidWishId = 101,
+## Коды ошибок
+| **Code** | **Description** |
+| --- | --- |
+| 2 | Параметр data пуст |
+| 3 | Параметр signature пуст |
+| 4 | Ошибка разбора запроса |
+| 5 | Недопустимая версия API |
+| 6 | Неверный публичный ключ |
+| 7 | Неверная подпись |
+| 8 | Недопустимый метод API |
+| 9 | Неверный/неполный запрос |
+| 90 | Недопустимый статус объекта |
+| 97 | Недопустимый рег. сайт желания |
+| 98 | Объект не найден |
+| 99 | Внутренняя ошибка |
+| 101 | Неверный идентификатор желания |
