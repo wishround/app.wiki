@@ -62,9 +62,7 @@
 | title | String (500) | Название желания |
 | amount | Number (0.00) | Сумма, которую собирает автор желания |
 | balance | Number (0.00) | Собранная на текущий момент сумма |
-| anniversary\_type | String (20) | Тип события, связанный с желанием:  
-birthday – день рождения  
-party – вечеринка  wedding – свадьба  travel – путешествие  child – рождение ребёнка  housewarming – новоселье  no\_reason – просто так  womens\_day – 8-е марта |
+| anniversary\_type | String (20) | Тип события, связанный с желанием: **birthday** – день рождения, **party** – вечеринка, **wedding** – свадьба, **travel** – путешествие, **child** – рождение ребёнка, **housewarming** – новоселье, **no\_reason** – просто так, **womens\_day** – 8-е марта |
 | recipient\_name | String (200) | Имя и фамилия получателя желания |
 | recipient\_avatar | String (500) | URL изображения – аватарка получателя желания |
 
@@ -94,15 +92,7 @@ party – вечеринка  wedding – свадьба  travel – путеш�
 | wish\_title | String (500) | Название желания |
 | wish\_amount | Number (0.00) | Сумма, которую собирает автор желания |
 | wish\_balance | Number (0.00) | Собранная на текущий момент сумма |
-| wish\_anniversary\_type | String (20) | Тип события, связанный с желанием:
-birthday – день рождения
-party – вечеринка
-wedding – свадьба
-travel – путешествие
-child – рождение ребёнка
-housewarming – новоселье
-no\_reason – просто так
-womens\_day – 8-е марта |
+| wish\_anniversary\_type | String (20) | Тип события, связанный с желанием: **birthday** – день рождения, **party** – вечеринка, **wedding** – свадьба, **travel** – путешествие, **child** – рождение ребёнка, **housewarming** – новоселье, **no\_reason** – просто так, **womens\_day** – 8-е марта  |
 | wish\_date | String (10) | Дата события, указанная автором при создании в виде **дд.мм.гггг** |
 | wish\_owner\_name | String (200) | Имя и фамилия автора желания |
 | wish\_owner\_avatar | String (500) | URL изображения – аватарка автора желания |
