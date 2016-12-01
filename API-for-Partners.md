@@ -54,7 +54,7 @@
 | action | String | search\_wishes |
 | wishes | Object | Найденные желания (описание объекта см. ниже) |
 
-**Объект**  **wish**** :**
+**Объект**  **wish** :
 
 | **Field** | **Type** | **Description** |
 | --- | --- | --- |
