@@ -62,7 +62,9 @@
 | title | String (500) | Название желания |
 | amount | Number (0.00) | Сумма, которую собирает автор желания |
 | balance | Number (0.00) | Собранная на текущий момент сумма |
-| anniversary\_type | String (20) | Тип события, связанный с желанием:  birthday – день рождения  party – вечеринка  wedding – свадьба  travel – путешествие  child – рождение ребёнка  housewarming – новоселье  no\_reason – просто так  womens\_day – 8-е марта |
+| anniversary\_type | String (20) | Тип события, связанный с желанием:  
+birthday – день рождения  
+party – вечеринка  wedding – свадьба  travel – путешествие  child – рождение ребёнка  housewarming – новоселье  no\_reason – просто так  womens\_day – 8-е марта |
 | recipient\_name | String (200) | Имя и фамилия получателя желания |
 | recipient\_avatar | String (500) | URL изображения – аватарка получателя желания |
 
