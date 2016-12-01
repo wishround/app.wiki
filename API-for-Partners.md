@@ -104,21 +104,6 @@
 | wish\_merchant | String (128) | Название сайта-партнёра, если желание было создано не вручную |
 | wish\_images | Array (String) | Массив строк, содержащий изображения, загруженные автором желания |
 
-MethodNotAllowed = 1,
-        DataIsEmpty = 2,
-        SignatureIsEmpty = 3,
-        FailToParseData = 4,
-        InvalidApiVersion = 5,
-        InvalidPublicKey = 6,
-        InvalidSignature = 7,
-        InvalidAction = 8,
-        InvalidRequest = 9,
-        InternalErrorUnexpectedBranch = 80,
-        InvalidEntityState = 90,
-        InvalidRegionalSite = 97,
-        EntityNotFound = 98,
-        InternalErrorDb = 99,
-        InvalidWishId = 101,
 ## Коды ошибок
 | **Code** | **Description** |
 | --- | --- |
